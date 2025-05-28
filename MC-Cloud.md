@@ -89,7 +89,7 @@ cd ~/app/minecraft-dev
 
 ### 2.2 Create docker-compose.yml
 ```bash
-nano docker-compose.yml
+nvim docker-compose.yml
 ```
 
 ```yaml
