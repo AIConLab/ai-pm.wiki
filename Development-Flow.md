@@ -44,6 +44,8 @@ gitGraph
 
 ## Initial Setup (One-time per developer)
 
+The following steps are done from the cloud server once you have logged in:
+
 ### 1. Generate SSH Key
 ```bash
 cd ~/.ssh
