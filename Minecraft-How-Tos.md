@@ -30,9 +30,18 @@ If you add a new function and can't see it after calling 'reload' then there is 
 
 #### Structure
 ```
-world/datapacks/buildmart-datapack/
-├── pack.mcmeta
-└── data/buildmart/function/setup_teams.mcfunction
+ai-pm-mc-world-dev/minecraft-dev/world/datapacks/
+├── buildmart-datapack
+│   ├── data
+│   │   └── buildmart
+│   │       └── function
+│   │           └── setup_teams.mcfunction
+│   └── pack.mcmeta
+└── bukkit
+    └── pack.mcmeta
+
+6 directories, 3 files
+root@mc-server:~# 
 ```
 
 #### pack.mcmeta
