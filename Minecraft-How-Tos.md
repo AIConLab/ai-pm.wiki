@@ -1,20 +1,20 @@
 ## Collection of Minecraft How Tos
 
 
-## Creating a '/function'
+### Creating a '/function'
 
 This is used so you don't have to manually chain command blocks or type a bunch of commands.
 If you add a new function and can't see it after calling 'reload' then there is likely an issue with one of your commands.
 
 
-### Structure
+#### Structure
 ```
 world/datapacks/buildmart-datapack/
 ├── pack.mcmeta
 └── data/buildmart/function/setup_teams.mcfunction
 ```
 
-### pack.mcmeta
+#### pack.mcmeta
 ```json
 {
     "pack": {
@@ -24,7 +24,7 @@ world/datapacks/buildmart-datapack/
 }
 ```
 
-### setup_teams.mcfunction
+#### setup_teams.mcfunction
 ```mcfunction
 team add AIPM "AI Project Manager"
 team add HumanPM "Human Project Manager"
@@ -50,13 +50,13 @@ scoreboard players set "No Project Manager" teamstats 0
 scoreboard players set "Admin Team" teamstats 0
 ```
 
-### Commands
+#### Commands
 ```
 /reload
 /function buildmart:setup_teams
 ```
 
-### Key Rules
+#### Key Rules
 - No `/` prefix in functions
 - Use `function` (singular) not `functions`
 - Don't use `§` color codes
