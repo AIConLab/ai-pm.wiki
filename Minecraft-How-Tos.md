@@ -1,5 +1,26 @@
 ## Collection of Minecraft How Tos
 
+### Useful commands
+
+
+```
+/execute positioned 31 -60 16 if block ~ ~ ~ white_wool run say "Found white wool!"
+
+/setblock 31 -60 16 air 
+
+/scoreboard objectives setdisplay sidebar placedAnvil
+
+/scoreboard objectives add placedAnvil minecraft.used:minecraft.anvil 
+/execute as @a[scores={placedAnvil=1..}] run say Placed an anvil!
+
+/scoreboard players set @a[scores={placedAnvil=1..}] placedAnvil 1
+```
+
+```
+/data get entity loopking Inventory
+```
+
+
 
 ### Creating a '/function'
 
