@@ -28,6 +28,7 @@
 - Copy: Use //copy to copy the entire selection
 - Paste: Use //paste wherever you want to place it
 
+Here is an example video of how to: [Video link](https://youtu.be/3C63vH44TGU)
 
 
 ## Reading Inv From NBT
