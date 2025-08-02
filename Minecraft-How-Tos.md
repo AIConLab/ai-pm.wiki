@@ -24,7 +24,7 @@
 ### Copy a structure
 
 - Select base perimeter: Use your wand to select just the flat base area of your structure
-- Expand vertically: Use //expand vert (safest option) or //expand <amount> up
+- Expand vertically: Use //expand <amount> up
 - Copy: Use //copy to copy the entire selection
 - Paste: Use //paste wherever you want to place it
 
