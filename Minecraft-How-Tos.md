@@ -131,6 +131,9 @@ root@mc-server:~/ai-pm-jc-dev/.docker#
 This is used so you don't have to manually chain command blocks or type a bunch of commands.
 If you add a new function and can't see it after calling 'reload' then there is likely an issue with one of your commands.
 
+## Ref
+[Datapacks](https://minecraft.wiki/w/Data_pack)
+
 
 ### Structure
 ```
