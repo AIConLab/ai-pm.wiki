@@ -29,7 +29,6 @@ sudo apt install -y \
     neovim \
     htop \
     unzip \
-    software-properties-common \
     apt-transport-https \
     ca-certificates \
     gnupg \
