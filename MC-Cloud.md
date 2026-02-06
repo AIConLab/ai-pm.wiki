@@ -10,7 +10,10 @@ cat ~/.ssh/id_rsa.pub  # Copy this public key
 
 ### 1.2 Create Digital Ocean Droplet
 1. Go to Digital Ocean → Create Droplet
-2. Ubuntu 24.04, 4GB RAM
+2. 
+debian-s-2vcpu-8gb-160gb-intel-atl1-01
+8 GB Memory / 2 Intel vCPUs / 160 GB Disk / ATL1 - Debian 12 x64
+
 3. Add your SSH key from step 1.1
 4. Create droplet, note the IP address
 
